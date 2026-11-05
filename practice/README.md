@@ -21,5 +21,6 @@
 17 | [Умножение матриц](                     https://github.com/conwor/cpl-homework-17) | 2 | 1 | [Создать решение](https://classroom50.org/nsu-syspro/cpl/assignments/homework-17/accept)
 18 | [Треугольник Паскаля](                  https://github.com/conwor/cpl-homework-18) | 2 | 1 | [Создать решение](https://classroom50.org/nsu-syspro/cpl/assignments/homework-18/accept)
 19 | [Разбиение текста на слова](            https://github.com/conwor/cpl-homework-19) | 2 | 1 | [Создать решение](https://classroom50.org/nsu-syspro/cpl/assignments/homework-19/accept)
+20 | [Преобразование строки в число](        https://github.com/conwor/cpl-homework-20) | 2 | 1 | [Создать решение](https://classroom50.org/nsu-syspro/cpl/assignments/homework-20/accept)
 
 **TODO**
