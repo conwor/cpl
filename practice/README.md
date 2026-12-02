@@ -23,5 +23,6 @@
 19 | [Разбиение текста на слова](            https://github.com/conwor/cpl-homework-19) | 2 | 1 | [Создать решение](https://classroom50.org/nsu-syspro/cpl/assignments/homework-19/accept)
 20 | [Преобразование строки в число](        https://github.com/conwor/cpl-homework-20) | 2 | 1 | [Создать решение](https://classroom50.org/nsu-syspro/cpl/assignments/homework-20/accept)
 21 | [Частота встречаемости букв](           https://github.com/conwor/cpl-homework-21) | 3 | 2 | [Создать решение](https://classroom50.org/nsu-syspro/cpl/assignments/homework-21/accept)
-21 | [Частотный словарь английского языка](  https://github.com/conwor/cpl-homework-22) | 3 | 2 | [Создать решение](https://classroom50.org/nsu-syspro/cpl/assignments/homework-22/accept)
-21 | [Conway's Game of Life](                https://github.com/conwor/cpl-homework-23) | 3 | 2 | [Создать решение](https://classroom50.org/nsu-syspro/cpl/assignments/homework-23/accept)
+22 | [Частотный словарь английского языка](  https://github.com/conwor/cpl-homework-22) | 3 | 2 | [Создать решение](https://classroom50.org/nsu-syspro/cpl/assignments/homework-22/accept)
+23 | [Conway's Game of Life](                https://github.com/conwor/cpl-homework-23) | 3 | 2 | [Создать решение](https://classroom50.org/nsu-syspro/cpl/assignments/homework-23/accept)
+24 | [Динамический массив макросами](        https://github.com/conwor/cpl-homework-24) | 4 | 2 | [Создать решение](https://classroom50.org/nsu-syspro/cpl/assignments/homework-24/accept)
