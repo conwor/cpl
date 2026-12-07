@@ -26,3 +26,5 @@
 22 | [Частотный словарь английского языка](  https://github.com/conwor/cpl-homework-22) | 3 | 2 | [Создать решение](https://classroom50.org/nsu-syspro/cpl/assignments/homework-22/accept)
 23 | [Conway's Game of Life](                https://github.com/conwor/cpl-homework-23) | 3 | 2 | [Создать решение](https://classroom50.org/nsu-syspro/cpl/assignments/homework-23/accept)
 24 | [Динамический массив макросами](        https://github.com/conwor/cpl-homework-24) | 4 | 2 | [Создать решение](https://classroom50.org/nsu-syspro/cpl/assignments/homework-24/accept)
+25 | [task queue + python_list](             https://github.com/DanCpp/va_args_task_template/tree/master) | 5 | 3 | [Создать решение](https://classroom50.org/nsu-syspro/cpl/assignments/homework-31/accept)
+26 | [Итераторы](                            https://github.com/DanCpp/iterators_task/tree/master) | 5 | 3 | [Создать решение](https://classroom50.org/nsu-syspro/cpl/assignments/homework-32/accept)
